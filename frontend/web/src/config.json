@@ -1,0 +1,5 @@
+{
+  "network": "https://sepolia.drpc.org",
+  "contractAddress": "0x0D15Cb38C7D49b0b9dA501b9318f6d46A2ad85F8",
+  "deployer": "0x01a31f99785f01eB84B10c888C348A44C04F5B96"
+}
